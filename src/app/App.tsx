@@ -1,12 +1,7 @@
-import '../app/styles/App.css'
+import "../app/styles/App.css";
 
-function App() { 
-
-  return (
-    <>         
-
-    </>
-  )
+function App() {
+  return <></>;
 }
 
-export default App
+export default App;
